@@ -43,6 +43,7 @@
 
 ### 图片生成
 - [stable-diffusion](https://github.com/CompVis/stable-diffusion): A latent text-to-image diffusion model, 大名鼎鼎的 SD
+- [漫页AI](https://manye.cc): 在线小说转漫画工作台，提供 366 款原创漫画画风，支持角色定妆锁定、8 字段分镜、单页重绘及 ZIP/长图导出；新注册送体验积分，官网提供免登录免费教程与 MIT 开源分镜工具包（https://github.com/yaogengzhu/manye-storyboard-kit）。
 
 ### 音乐声音
 - [bark](https://github.com/suno-ai/bark): Text-Prompted Generative Audio Model, 文本提示生成音频模型
